@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import { parseArgs } from 'node:util';
 import { readFileSync } from 'node:fs';
+import genDiff from '../index.js';
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
@@ -23,4 +24,10 @@ Options:
 } else if (values.version) {
   const { version } = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
   console.log(version);
+} else if (positionals.length !== 2) {
+  console.error('Please provide two file paths.');
+  process.exitCode = 1;
+} else {
+  console.log(genDiff(positionals[0], positionals[1], values.format));
 }
+

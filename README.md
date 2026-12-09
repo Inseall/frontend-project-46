@@ -1,5 +1,7 @@
 # Вычислитель отличий (JS)
 
+[![CI](https://github.com/Inseall/frontend-project-46/actions/workflows/ci.yml/badge.svg)](https://github.com/Inseall/frontend-project-46/actions/workflows/ci.yml)
+
 [![hexlet-check](https://github.com/Inseall/frontend-project-46/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/Inseall/frontend-project-46/actions)
 
 Узнаете, как создавать cli приложения, парсить и форматировать данные в json, yaml. Научитесь проектировать архитектуру приложений. А также писать unit-тесты.
@@ -22,8 +24,21 @@ cd frontend-project-46
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+Сравнение примеров из проекта:
 
+```bash
+node bin/gendiff.js __fixtures__/file1.json __fixtures__/file2.json
+```
+
+[Запись примера в формате asciicast](demo.cast). Чтобы воспроизвести её при установленной утилите asciinema, выполните `asciinema play demo.cast`.
+
+Сравнение YAML-файлов:
+
+```bash
+node bin/gendiff.js __fixtures__/file1.yml __fixtures__/file2.yaml
+```
+
+[Запись примера YAML](demo-yaml.cast) можно воспроизвести командой `asciinema play demo-yaml.cast`.
 ---
 
 <details>
@@ -36,3 +51,6 @@ cd frontend-project-46
 ## О Хекслете
 
 [Хекслет](https://ru.hexlet.io/) — школа программирования: авторские программы обучения с практикой, поддержкой наставников и реальными проектами, которые остаются в резюме. Этот репозиторий — один из таких проектов.
+
+
+
