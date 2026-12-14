@@ -39,6 +39,31 @@ node bin/gendiff.js __fixtures__/file1.yml __fixtures__/file2.yaml
 ```
 
 [Запись примера YAML](demo-yaml.cast) можно воспроизвести командой `asciinema play demo-yaml.cast`.
+Сравнение вложенных структур (формат `stylish` используется по умолчанию):
+
+```bash
+node bin/gendiff.js __fixtures__/nested1.json __fixtures__/nested2.json
+```
+
+[Запись примера](demo-nested.cast) можно воспроизвести командой `asciinema play demo-nested.cast`.
+
+Формат `plain` показывает только изменения и полный путь к каждому свойству.
+
+```bash
+node bin/gendiff.js --format plain __fixtures__/nested1.json __fixtures__/nested2.json
+```
+
+[Демонстрация plain](demo-plain.cast) воспроизводится командой `asciinema play demo-plain.cast`.
+
+
+Формат JSON содержит структурированное дерево различий.
+
+```bash
+node bin/gendiff.js --format json __fixtures__/file1.json __fixtures__/file2.json
+```
+
+[Демонстрацию JSON](demo-json.cast) можно воспроизвести командой `asciinema play demo-json.cast`.
+
 ---
 
 <details>
@@ -51,6 +76,7 @@ node bin/gendiff.js __fixtures__/file1.yml __fixtures__/file2.yaml
 ## О Хекслете
 
 [Хекслет](https://ru.hexlet.io/) — школа программирования: авторские программы обучения с практикой, поддержкой наставников и реальными проектами, которые остаются в резюме. Этот репозиторий — один из таких проектов.
+
 
 
 

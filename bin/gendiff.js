@@ -8,7 +8,7 @@ const { values, positionals } = parseArgs({
   options: {
     help: { type: 'boolean', short: 'h' },
     version: { type: 'boolean', short: 'V' },
-    format: { type: 'string', short: 'f' },
+    format: { type: 'string', short: 'f', default: 'stylish' },
   },
 });
 
@@ -30,4 +30,5 @@ Options:
 } else {
   console.log(genDiff(positionals[0], positionals[1], values.format));
 }
+
 
